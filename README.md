@@ -11,7 +11,6 @@ Leet code solved problem using Cpp
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0004-median-of-two-sorted-arrays](https://github.com/suriyan658/leetcode-solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
