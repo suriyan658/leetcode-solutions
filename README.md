@@ -8,6 +8,7 @@ Leet code solved problem using Cpp
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0383-ransom-note](https://github.com/suriyan658/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -20,6 +21,7 @@ Leet code solved problem using Cpp
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0561-array-partition](https://github.com/suriyan658/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/suriyan658/leetcode-solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [3379-transformed-array](https://github.com/suriyan658/leetcode-solutions/tree/main/3379-transformed-array/) | Easy |
@@ -31,6 +33,7 @@ Leet code solved problem using Cpp
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0561-array-partition](https://github.com/suriyan658/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/suriyan658/leetcode-solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 ## Counting Sort
@@ -41,4 +44,16 @@ Leet code solved problem using Cpp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3379-transformed-array](https://github.com/suriyan658/leetcode-solutions/tree/main/3379-transformed-array/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
