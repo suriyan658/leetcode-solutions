@@ -22,6 +22,7 @@ Leet code solved problem using Cpp
 | ------- | ------- |
 | [0561-array-partition](https://github.com/suriyan658/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/suriyan658/leetcode-solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
+| [3379-transformed-array](https://github.com/suriyan658/leetcode-solutions/tree/main/3379-transformed-array/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -36,4 +37,8 @@ Leet code solved problem using Cpp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0561-array-partition](https://github.com/suriyan658/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3379-transformed-array](https://github.com/suriyan658/leetcode-solutions/tree/main/3379-transformed-array/) | Easy |
 <!---LeetCode Topics End-->
