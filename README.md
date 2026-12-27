@@ -10,10 +10,12 @@ Leet code solved problem using Cpp
 | ------- | ------- |
 | [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0383-ransom-note](https://github.com/suriyan658/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
+| [0389-find-the-difference](https://github.com/suriyan658/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/suriyan658/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
+| [0389-find-the-difference](https://github.com/suriyan658/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -35,6 +37,7 @@ Leet code solved problem using Cpp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [0389-find-the-difference](https://github.com/suriyan658/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0561-array-partition](https://github.com/suriyan658/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/suriyan658/leetcode-solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 ## Counting Sort
@@ -58,4 +61,5 @@ Leet code solved problem using Cpp
 | ------- | ------- |
 | [0136-single-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [0389-find-the-difference](https://github.com/suriyan658/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 <!---LeetCode Topics End-->
