@@ -21,14 +21,17 @@ Leet code solved problem using Cpp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0561-array-partition](https://github.com/suriyan658/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/suriyan658/leetcode-solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0561-array-partition](https://github.com/suriyan658/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/suriyan658/leetcode-solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0561-array-partition](https://github.com/suriyan658/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/suriyan658/leetcode-solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
