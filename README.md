@@ -24,6 +24,7 @@ Leet code solved problem using Cpp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/suriyan658/leetcode-solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/suriyan658/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0136-single-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0561-array-partition](https://github.com/suriyan658/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
@@ -38,6 +39,7 @@ Leet code solved problem using Cpp
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/suriyan658/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0389-find-the-difference](https://github.com/suriyan658/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0561-array-partition](https://github.com/suriyan658/leetcode-solutions/tree/main/0561-array-partition/) | Easy |
@@ -68,4 +70,5 @@ Leet code solved problem using Cpp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/suriyan658/leetcode-solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/suriyan658/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 <!---LeetCode Topics End-->
