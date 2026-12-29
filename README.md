@@ -14,6 +14,7 @@ Leet code solved problem using Cpp
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/suriyan658/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0383-ransom-note](https://github.com/suriyan658/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/suriyan658/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
 ## Counting
@@ -24,6 +25,7 @@ Leet code solved problem using Cpp
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/suriyan658/leetcode-solutions/tree/main/0011-container-with-most-water/) | Medium |
+| [0014-longest-common-prefix](https://github.com/suriyan658/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/suriyan658/leetcode-solutions/tree/main/0015-3sum/) | Medium |
 | [0136-single-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
@@ -71,4 +73,8 @@ Leet code solved problem using Cpp
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/suriyan658/leetcode-solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/suriyan658/leetcode-solutions/tree/main/0015-3sum/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/suriyan658/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
