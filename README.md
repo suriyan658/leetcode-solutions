@@ -12,6 +12,7 @@ Leet code solved problem using Cpp
 | [0268-missing-number](https://github.com/suriyan658/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0383-ransom-note](https://github.com/suriyan658/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/suriyan658/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/suriyan658/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -19,6 +20,7 @@ Leet code solved problem using Cpp
 | [0014-longest-common-prefix](https://github.com/suriyan658/leetcode-solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0383-ransom-note](https://github.com/suriyan658/leetcode-solutions/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/suriyan658/leetcode-solutions/tree/main/0389-find-the-difference/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/suriyan658/leetcode-solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
